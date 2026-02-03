@@ -1,0 +1,188 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #161616;
+    font-family: "Inter", system-ui, sans-serif;
+    color: white;
+    margin: 0;
+}
+#page-banner {
+    padding: 80px 20px 60px;
+    text-align: center;
+}
+
+.logo {
+    color: #b79c05;
+    font-size: 42px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.small {
+    color: #b79c05;
+    font-size: 18px;
+    opacity: 0.85;
+}
+
+#page-banner h1,
+#page-banner p {
+    margin: 12px 0;
+}
+
+#page-banner input {
+    width: 100%;
+    max-width: 360px;
+    font-size: 15px;
+    margin: 30px auto 0;
+    padding: 12px 14px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+}
+#list-of-tasks {
+    max-width: 900px;
+    margin: 60px auto;
+    padding: 0 20px;
+}
+
+.title {
+    font-size: 22px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+#list-of-tasks ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+#list-of-tasks li {
+    background: #1d1d1d;
+    padding: 18px 20px;
+    margin: 14px 0;
+    border-left: 4px solid #b79c05;
+    border-radius: 6px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    transition: transform 0.2s ease, background 0.2s ease;
+}
+
+#list-of-tasks li:hover {
+    background: #222;
+    transform: translateY(-10px);
+}
+
+.name {
+    font-size: 15px;
+    color: white;
+}
+
+.delete {
+    cursor: pointer;
+    background: #b79c05;
+    color: #161616;
+    border-radius: 6px;
+    padding: 6px 12px;
+    font-size: 13px;
+    font-weight: 500;
+    transition: all 0.2s ease;
+}
+
+.delete:hover {
+    background: #161616;
+    color: white;
+    border: 1px solid #b79c05;
+}
+
+#add-task {
+    max-width: 420px;
+    margin: 80px auto 0;
+    display: flex;
+}
+
+#add-task input {
+    flex: 1;
+    font-size: 15px;
+    padding: 12px;
+    border-radius: 8px 0 0 8px;
+    border: none;
+    outline: none;
+}
+
+#search-tasks {
+    max-width: 420px;
+    margin: 80px auto 0;
+    display: flex;
+}
+
+#search-tasks input {
+    flex: 1;
+    font-size: 15px;
+    padding: 12px;
+    border-radius: 8px 0 0 8px;
+    border: none;
+    outline: none;
+}
+
+#search-tasks button {
+    width: 110px;
+    font-size: 15px;
+    cursor: pointer;
+    background: #b79c05;
+    color: #161616;
+    border: none;
+    border-radius: 0 8px 8px 0;
+    transition: all 0.2s ease;
+}
+
+#search-tasks button:hover {
+    background: #161616;
+    color: white;
+    border: 1px solid #b79c05;
+}
+
+#add-task button {
+    width: 110px;
+    font-size: 15px;
+    cursor: pointer;
+    background: #b79c05;
+    color: #161616;
+    border: none;
+    border-radius: 0 8px 8px 0;
+    transition: all 0.2s ease;
+}
+
+#add-task button:hover {
+    background: #161616;
+    color: white;
+    border: 1px solid #b79c05;
+}
+
+.hidden {
+    display: none;
+}
+
+.primary-btn {
+    background: #b79c05;
+    color: #161616;
+    border: none;
+    padding: 12px 28px;
+    border-radius: 6px;
+    font-size: 15px;
+    cursor: pointer;
+    margin: 30px auto;
+    display: block;
+    transition: all 0.2s ease;
+}
+
+.primary-btn:hover {
+    background: #161616;
+    color: white;
+    border: 1px solid #b79c05;
+}

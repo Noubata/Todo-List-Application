@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <header>
+        <div id="page-banner">
+            <h1 class="logo">TO-DO LIST APPLICATION</h1>
+            <p class="small">Your daily schedule, simplified!!</p>
+            
+        </div>
+        
+            <form id="add-task">
+                <input id="input" type="text" placeholder="Add a new task">
+                <button>Add</button>
+            </form>
+            <form id="search-tasks">
+                <input type="text" placeholder="Search task" id="searching">
+                <button>Search</button>
+            </form>
+        
+        <button id="toggleTasks" class="primary-btn">View my tasks</button>
+    </header>
+    <section id="list-of-tasks" class="hidden">
+            <h2 class="title">My Tasks</h2>
+            <ul>
+            <li>
+                <span class="name">Production-ready API</span>
+	    		<span class="delete">delete</span>
+            </li>
+            <li>
+                <span class="name">Database-Create table</span>
+	    		<span class="delete">delete</span>
+            </li>
+            <li>
+                <span class="name">Spring Boot-annotations</span>
+	    		<span class="delete">delete</span>
+            </li>
+        </ul>
+    </section>
+
+<script src="./script.js"></script>
+</body>
+</html>
